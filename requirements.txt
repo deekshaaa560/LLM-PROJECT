@@ -1,0 +1,13 @@
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-classic
+youtube-transcript-api
+yt-dlp
+openai-whisper
+moviepy
+tubescrape
+sentence-transformers
+chromadb
